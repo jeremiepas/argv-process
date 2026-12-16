@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/jeremiepas/argv-process/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiepas/argv-process/actions/workflows/ci.yml)
 [![Hackage](https://img.shields.io/hackage/v/argv-process.svg)](https://hackage.haskell.org/package/argv-process)
+[![hackage.avionix](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjeremiepas%2Fargv-process%2Fbadges%2Fhackage-avionix.json)](https://hackage.avionix.space/package/argv-process)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Run a program from an argument vector, never through a shell, with a time limit and no orphan process.
